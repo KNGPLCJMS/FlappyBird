@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://babb42k88qqvm"]
+
+[ext_resource type="Script" uid="uid://toiskhqfx542" path="res://scripts/button.gd" id="1_4ignj"]
+
+[node name="title" type="Node2D" unique_id=1498008770]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=419080449]
+
+[node name="ColorRect" type="ColorRect" parent="Node2D" unique_id=203843295]
+offset_right = 1161.0
+offset_bottom = 662.0
+color = Color(0.673222, 0.9989355, 0.99999994, 1)
+
+[node name="Polygon2D3" type="Polygon2D" parent="Node2D" unique_id=1550658825]
+position = Vector2(-5.923793, 108.45259)
+scale = Vector2(1.0152414, 0.7228071)
+color = Color(1.2513996e-06, 0.47765166, 0.6175559, 1)
+polygon = PackedVector2Array(-5, 651, 1182.8948, 652.3835, 1172.3882, 543.7938, 1114, 456, 1027.2668, 501.58258, 932, 493, 851.939, 537.55334, 795, 488, 709.11584, 444.85925, 574.1726, 478.06308, 418.54462, 424.10678, 353.53543, 444.85925, 248.14178, 425.49036, 188.05753, 440.70877, 132.89824, 437.94177, 86.60383, 478.06308, 51.144283, 454.5437, 1, 455)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Node2D" unique_id=1202290814]
+position = Vector2(-5.9237933, 180.45258)
+scale = Vector2(1.0152414, 0.7228071)
+color = Color(0, 0.4094957, 0.5285588, 1)
+polygon = PackedVector2Array(-5, 651, 1182.8948, 652.3835, 1172.3882, 543.7938, 1114, 456, 1027.2668, 501.58258, 932, 493, 795, 488, 709.11584, 444.85925, 618, 479, 460, 366, 353.53543, 444.85925, 248.14178, 425.49036, 168, 386, 132.89824, 437.94177, 85, 426, 51.144283, 454.5437, 1, 455)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D" unique_id=983245019]
+position = Vector2(-5.9237933, 333.49475)
+scale = Vector2(1.0152414, 0.4877193)
+color = Color(3.6098064e-07, 0.2507465, 0.32853284, 1)
+polygon = PackedVector2Array(-5, 651, 1176, 651, 1114, 456, 932, 493, 795, 488, 758, 444, 618, 479, 460, 366, 363.3853, 466, 256, 472, 168, 386, 147, 427, 85, 426, 75, 465, 1, 455)
+
+[node name="ColorRect2" type="ColorRect" parent="Node2D" unique_id=1444353048]
+offset_right = 1161.0
+offset_bottom = 662.0
+color = Color(0, 0, 0, 0.39607844)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1430100842]
+offset_right = 1152.0
+offset_bottom = 209.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/normal_font_size = 150
+text = "Flappy Santa"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=485422168]
+offset_left = 272.0
+offset_top = 468.0
+offset_right = 858.0
+offset_bottom = 551.0
+text = "Start Game"
+script = ExtResource("1_4ignj")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

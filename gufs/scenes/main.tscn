@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://lb22h1wbxi8s"]
+
+[ext_resource type="PackedScene" uid="uid://2muys4fjb0wd" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://2rs3adng63fv" path="res://scenes/main.gd" id="1_tefeu"]
+[ext_resource type="Script" uid="uid://shlsolk0ijl6" path="res://scripts/boundaries.gd" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://crhmk617m8mb5" path="res://scripts/icicles.gd" id="3_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://bv8xo4l7wu6w5" path="res://assets/icicle.png" id="5_o6xl0"]
+[ext_resource type="Script" uid="uid://05muimmswx40" path="res://scripts/snowball.gd" id="5_tbgi4"]
+[ext_resource type="Script" uid="uid://djb7g75f5s4sa" path="res://scenes/score.gd" id="7_o6xl0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
+size = Vector2(1212, 71)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbgi4"]
+size = Vector2(53, 562)
+
+[node name="main" type="Node2D" unique_id=1608930288]
+script = ExtResource("1_tefeu")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=284497702]
+
+[node name="ColorRect" type="ColorRect" parent="Node2D" unique_id=2005517376]
+offset_right = 1161.0
+offset_bottom = 662.0
+color = Color(0.673222, 0.9989355, 0.99999994, 1)
+
+[node name="Polygon2D3" type="Polygon2D" parent="Node2D" unique_id=1350018870]
+position = Vector2(-5.923793, 108.45259)
+scale = Vector2(1.0152414, 0.7228071)
+color = Color(1.2513996e-06, 0.47765166, 0.6175559, 1)
+polygon = PackedVector2Array(-5, 651, 1182.8948, 652.3835, 1172.3882, 543.7938, 1114, 456, 1027.2668, 501.58258, 932, 493, 851.939, 537.55334, 795, 488, 709.11584, 444.85925, 574.1726, 478.06308, 418.54462, 424.10678, 353.53543, 444.85925, 248.14178, 425.49036, 188.05753, 440.70877, 132.89824, 437.94177, 86.60383, 478.06308, 51.144283, 454.5437, 1, 455)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Node2D" unique_id=325359302]
+position = Vector2(-5.9237933, 180.45258)
+scale = Vector2(1.0152414, 0.7228071)
+color = Color(0, 0.4094957, 0.5285588, 1)
+polygon = PackedVector2Array(-5, 651, 1182.8948, 652.3835, 1172.3882, 543.7938, 1114, 456, 1027.2668, 501.58258, 932, 493, 795, 488, 709.11584, 444.85925, 618, 479, 460, 366, 353.53543, 444.85925, 248.14178, 425.49036, 168, 386, 132.89824, 437.94177, 85, 426, 51.144283, 454.5437, 1, 455)
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D" unique_id=1624417329]
+position = Vector2(-5.9237933, 333.49475)
+scale = Vector2(1.0152414, 0.4877193)
+color = Color(3.6098064e-07, 0.2507465, 0.32853284, 1)
+polygon = PackedVector2Array(-5, 651, 1176, 651, 1114, 456, 932, 493, 795, 488, 758, 444, 618, 479, 460, 366, 363.3853, 466, 256, 472, 168, 386, 147, 427, 85, 426, 75, 465, 1, 455)
+
+[node name="ColorRect2" type="ColorRect" parent="Node2D" unique_id=1781280323]
+offset_right = 1161.0
+offset_bottom = 662.0
+color = Color(0, 0, 0, 0.39607844)
+
+[node name="Player" parent="." unique_id=1061018480 instance=ExtResource("1_o5qli")]
+position = Vector2(-69, 69)
+
+[node name="boundaries" type="Area2D" parent="." unique_id=1654837309]
+script = ExtResource("2_0wfyh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boundaries" unique_id=1593092774]
+position = Vector2(589, -75)
+shape = SubResource("RectangleShape2D_0wfyh")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="boundaries" unique_id=514119053]
+position = Vector2(596, 736)
+shape = SubResource("RectangleShape2D_0wfyh")
+
+[node name="icicles" type="Area2D" parent="." unique_id=1982593562]
+position = Vector2(-1350, 101)
+script = ExtResource("3_jyhfs")
+
+[node name="Sprite2D" type="Sprite2D" parent="icicles" unique_id=159783100]
+position = Vector2(1283, 369.00003)
+scale = Vector2(1.173732, 4.1810074)
+texture = ExtResource("5_o6xl0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="icicles" unique_id=699436956]
+position = Vector2(1282.5, 368)
+scale = Vector2(1.9652278, 0.8030426)
+shape = SubResource("RectangleShape2D_tbgi4")
+
+[node name="Sprite2D2" type="Sprite2D" parent="icicles" unique_id=1479336233]
+position = Vector2(1283, -440.00003)
+rotation = 3.1415927
+scale = Vector2(1.173732, 4.1810074)
+texture = ExtResource("5_o6xl0")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="icicles" unique_id=506623713]
+position = Vector2(1282.5, -441.00006)
+scale = Vector2(1.9652278, 0.8030426)
+shape = SubResource("RectangleShape2D_tbgi4")
+
+[node name="snowball" type="Area2D" parent="." unique_id=129308051]
+position = Vector2(-2632, 282)
+script = ExtResource("5_tbgi4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="snowball" unique_id=269038030]
+position = Vector2(2551.1838, 19.551147)
+scale = Vector2(1.7978063, 0.18367137)
+shape = SubResource("RectangleShape2D_tbgi4")
+
+[node name="Polygon2D2" type="Polygon2D" parent="snowball" unique_id=1545295537]
+position = Vector2(-447, 53)
+color = Color(0.7392882, 0.7392882, 0.7392882, 1)
+polygon = PackedVector2Array(3000, -79, 2956, -61, 2949, -18, 2969, 4, 3001, 5, 3013, 10, 3027, 2, 3034, -10, 3039, -50, 3028, -70)
+
+[node name="Polygon2D" type="Polygon2D" parent="snowball" unique_id=489790622]
+position = Vector2(-241, 49.999985)
+scale = Vector2(0.9310345, 0.9404762)
+polygon = PackedVector2Array(3003, -77, 2960, -59, 2952, -22, 2973, 2, 3000, 2, 3011, 7, 3023, 2, 3032, -8, 3039, -50, 3025, -63)
+
+[node name="Score" type="RichTextLabel" parent="." unique_id=1450581617]
+offset_left = 1.0
+offset_top = 26.0
+offset_right = 1061.0
+offset_bottom = 234.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_font_sizes/normal_font_size = 75
+text = "0"
+horizontal_alignment = 1
+script = ExtResource("7_o6xl0")
+
+[connection signal="body_entered" from="boundaries" to="boundaries" method="_on_body_entered"]
+[connection signal="body_entered" from="icicles" to="boundaries" method="_on_icicles_body_entered"]
+[connection signal="body_entered" from="snowball" to="boundaries" method="_on_snowball_body_entered"]
